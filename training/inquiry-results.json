@@ -1,0 +1,265 @@
+{
+  "report": [
+    {
+      "world": 1,
+      "links": [
+        0,
+        1,
+        2
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 3
+    },
+    {
+      "world": 2,
+      "links": [
+        0,
+        1,
+        2
+      ],
+      "wrongPredictions": 0,
+      "prototypes": 6
+    },
+    {
+      "world": 3,
+      "links": [
+        2,
+        1,
+        0
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 4,
+      "links": [
+        2,
+        0,
+        1
+      ],
+      "wrongPredictions": 2,
+      "prototypes": 6
+    },
+    {
+      "world": 5,
+      "links": [
+        0,
+        2,
+        1
+      ],
+      "wrongPredictions": 2,
+      "prototypes": 6
+    },
+    {
+      "world": 6,
+      "links": [
+        2,
+        1,
+        0
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 7,
+      "links": [
+        1,
+        2,
+        0
+      ],
+      "wrongPredictions": 0,
+      "prototypes": 6
+    },
+    {
+      "world": 8,
+      "links": [
+        1,
+        0,
+        2
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 9,
+      "links": [
+        0,
+        2,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 10,
+      "links": [
+        2,
+        1,
+        0
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 11,
+      "links": [
+        0,
+        1,
+        2
+      ],
+      "wrongPredictions": 0,
+      "prototypes": 6
+    },
+    {
+      "world": 12,
+      "links": [
+        2,
+        0,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 13,
+      "links": [
+        0,
+        2,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 14,
+      "links": [
+        2,
+        0,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 15,
+      "links": [
+        0,
+        1,
+        2
+      ],
+      "wrongPredictions": 0,
+      "prototypes": 6
+    },
+    {
+      "world": 16,
+      "links": [
+        2,
+        1,
+        0
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 17,
+      "links": [
+        0,
+        2,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 18,
+      "links": [
+        2,
+        0,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 19,
+      "links": [
+        1,
+        0,
+        2
+      ],
+      "wrongPredictions": 0,
+      "prototypes": 6
+    },
+    {
+      "world": 20,
+      "links": [
+        2,
+        0,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 21,
+      "links": [
+        1,
+        2,
+        0
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 22,
+      "links": [
+        1,
+        2,
+        0
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    },
+    {
+      "world": 23,
+      "links": [
+        2,
+        0,
+        1
+      ],
+      "wrongPredictions": 0,
+      "prototypes": 6
+    },
+    {
+      "world": 24,
+      "links": [
+        0,
+        2,
+        1
+      ],
+      "wrongPredictions": 1,
+      "prototypes": 6
+    }
+  ],
+  "totals": {
+    "questions": 72,
+    "tests": 144,
+    "failed": 20,
+    "confirmed": 72
+  },
+  "skill": [
+    [
+      36,
+      72
+    ],
+    [
+      23,
+      72
+    ],
+    [
+      20,
+      72
+    ]
+  ],
+  "thirdPressGoals": 72
+}

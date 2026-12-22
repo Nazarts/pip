@@ -1,0 +1,40 @@
+<main id="mind7" class="wrap page" hidden lang="uk">
+ <div class="spread intro"><div><h1 id="heading7">Як Pip навчається</h1><p id="subtitle7"></p></div>
+ <div class="modes7"><button id="search7">Дослідження</button><button id="net7">Нейромережа</button></div></div>
+ <div id="neural7">
+ <div class="desk7">
+  <section class="panel sheet7"><h2>01 &nbsp; Зображення</h2>
+   <div class="paper7"><canvas width="640" height="380" id="view7"></canvas></div>
+   <div class="row"><select id="pick7" aria-label="Фігура"></select><button id="vary7">Інший вид</button></div>
+   <button id="mistake7">Знайти помилку</button><button id="edit7" class="bare">Змінити в Concepts ↗</button>
+  </section>
+  <section class="panel sheet7"><div class="spread"><h2>02 &nbsp; Нейронна мережа</h2><small id="size7"></small></div>
+   <div id="graph7"></div>
+   <small>Товщина лінії показує силу зв’язку. Синій означає додатну вагу, рудий — від’ємну. Коло має базову оцінку 0 до softmax.</small>
+  </section>
+  <section class="panel sheet7"><h2>03 &nbsp; Перевірка правил</h2>
+   <div id="proof7"></div><button id="practice7" class="primary">Вчитися на цьому</button>
+  </section>
+ </div>
+ <section class="panel sheet7" style="margin-top:16px">
+   <div class="spread"><h2 id="progress7"></h2><div class="row"><button id="reset7" class="bare">Скинути мережу</button><button id="step7">Один крок</button><button class="primary" id="run7">Навчати</button></div></div>
+   <div id="growth7"></div><div class="spread"><p id="report7"></p><button id="journal7" class="bare">Журнал відбору ↗</button></div>
+   <div class="spread" id="extra7"><p>Дай нове визначення й подивись, як мережа додасть клас.</p><button id="add7">Навчити семикутника</button></div>
+ </section>
+ </div>
+ <div id="explore7" hidden>
+  <div id="layoutWorld7">
+   <section class="panel">
+    <div class="spread pad7"><h2 id="place7"></h2><button id="new7">Інший світ</button></div>
+    <canvas id="world7" width="1440" height="820" aria-label="Три пристрої та три кнопки із символами"></canvas>
+    <div class="spread pad7"><div><small id="count7"></small><br><label style="font-size:13px"><input type="checkbox" id="forever7"> Переходити до нових світів</label></div><div class="row"><button id="once7">Один крок</button><button class="primary" id="auto7">Досліджувати</button></div></div>
+   </section>
+   <section class="panel sheet7"><div class="spread"><h2>Щоденник Pip</h2><button class="bare" id="mentor7"></button></div>
+    <div id="story7" aria-live="polite"></div>
+    <div class="spread"><button class="bare" id="archive7">Усі записи ↗</button><button class="bare" id="rules7">Як це працює?</button></div>
+   </section>
+  </div>
+  <section class="panel pad7" style="margin-top:16px"><div class="spread"><h2>Що я перевірив</h2><small id="stats7"></small></div><div id="evidence7"></div></section>
+ </div>
+ <p role="status" id="note7"></p>
+</main>

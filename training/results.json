@@ -1,0 +1,162 @@
+[
+  {
+    "step": 0,
+    "lessons": 0,
+    "learned": 0,
+    "unresolved": 0,
+    "result": {
+      "en": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 1,
+    "lessons": 1,
+    "learned": 0,
+    "unresolved": 2,
+    "result": {
+      "en": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 3,
+    "lessons": 2,
+    "learned": 1,
+    "unresolved": 2,
+    "result": {
+      "en": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 6,
+    "lessons": 3,
+    "learned": 2,
+    "unresolved": 2,
+    "result": {
+      "en": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 17,
+    "lessons": 11,
+    "learned": 9,
+    "unresolved": 2,
+    "result": {
+      "en": {
+        "describe": 8,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 30,
+    "lessons": 21,
+    "learned": 13,
+    "unresolved": 2,
+    "result": {
+      "en": {
+        "describe": 10,
+        "command": 30,
+        "position": 0,
+        "sequence": 0
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 45,
+    "lessons": 30,
+    "learned": 17,
+    "unresolved": 0,
+    "result": {
+      "en": {
+        "describe": 10,
+        "command": 30,
+        "position": 30,
+        "sequence": 30
+      },
+      "uk": {
+        "describe": 0,
+        "command": 0,
+        "position": 0,
+        "sequence": 0
+      }
+    }
+  },
+  {
+    "step": 90,
+    "lessons": 60,
+    "learned": 34,
+    "unresolved": 0,
+    "result": {
+      "en": {
+        "describe": 10,
+        "command": 30,
+        "position": 30,
+        "sequence": 30
+      },
+      "uk": {
+        "describe": 10,
+        "command": 30,
+        "position": 30,
+        "sequence": 30
+      }
+    }
+  }
+]

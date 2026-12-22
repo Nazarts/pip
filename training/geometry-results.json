@@ -1,0 +1,21 @@
+{
+  "memory_compact_json_bytes": {
+    "before": 14713,
+    "labelBytes": 291,
+    "vectors": 11144,
+    "after": 8865
+  },
+  "logical_answers": [
+    "Yes. Every square meets the requirements for rectangle (4 sides, all angles are 90°).",
+    "No. The definition of rectangle does not require equal side lengths.",
+    "Yes. Every square meets the requirements for rhombus (4 sides, equal side lengths).",
+    "With 4 equal sides of length 7 and equal angles, the area is 49 square units."
+  ],
+  "tests": {
+    "passed": 300,
+    "rotations": 300,
+    "quad_passed": 24,
+    "quad_tests": 24
+  },
+  "integration": "Passed alias transfer, invented concept, contradictions, rotation, PNG import, recall, image-to-concept, reloading and out-of-domain controls."
+}

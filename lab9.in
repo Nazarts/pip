@@ -1,0 +1,24 @@
+<main id="lab9" class="wrap page" lang="uk" hidden>
+ <div class="spread intro"><div><h1>Як Pip обирає</h1><p>Однакові завдання для всіх кандидатів. У пам’ять переходить переможець.</p></div><div class="row"><button class="bare" id="method9">Як рахується бал?</button><button id="custom9">Свій дослід</button></div></div>
+ <div class="spread panel bar9">
+  <div id="switch9"><button id="logic9">Символи й формули</button><button id="neural9">Нейрони</button><button id="cold9">Від 1 нейрона</button></div>
+  <div class="row" id="live9"><label><input id="bonus9" type="checkbox"> Бонус за новий символ</label><button id="single9">Крок</button><button class="primary" id="run9">Пройти серію</button></div>
+ </div>
+ <div class="layout9">
+  <section class="panel panel9"><div class="spread"><h2 id="count9"></h2><button class="bare" id="reset9">З початку</button></div>
+   <select id="mobile9" aria-label="Досліди"></select>
+   <div id="history9"></div>
+   <small id="caption9"></small>
+  </section>
+  <section class="panel panel9"><div class="spread"><h2 id="task9"></h2><button id="data9" class="bare">Приклади ↗</button></div>
+   <p id="tip9"></p>
+   <div id="table9"></div>
+   <div id="why9"></div>
+   <div id="probe9"><div class="spread"><h3>Перевір сам</h3><button class="bare" id="link9">До символу ↗</button></div>
+    <form id="try9" class="row"><input id="x9" aria-label="Новий приклад" maxlength="200" required><button>Запитати</button></form>
+    <p id="answer9" aria-live="polite"></p>
+   </div>
+   <small id="ablation9"></small>
+  </section>
+ </div><p id="msg9" role="status"></p>
+</main>

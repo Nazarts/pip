@@ -1,0 +1,33 @@
+<main id="book8" class="wrap page" lang="uk" hidden>
+ <div class="spread intro"><div><h1>Як пов’язаний світ</h1><p id="summary8"></p></div><div class="row"><button id="courseInfo8">Про навчання</button><button class="primary" id="courseRun8">Почати курс</button></div></div>
+ <div class="columns8">
+ <div class="panel section8">
+  <div class="row"><select id="lesson8" aria-label="Вибрати приклад"></select><button aria-label="Наступний приклад" id="next8">Далі →</button></div>
+  <div id="scene8">
+   <div id="frame8"><img id="pic8" alt="Зображення для розпізнавання" hidden><div id="empty8">＋ Фото</div></div>
+   <textarea id="text8" rows="5" aria-label="Текст для читання" maxlength="1200" placeholder="Напиши коротку історію або задачу…"></textarea>
+  </div>
+  <div class="spread"><div class="row"><button id="file8">Своє фото</button><button class="bare" id="album8">Альбом</button><button class="bare" id="clear8">Очистити</button></div><div class="row"><button id="read8">Прочитати</button><button id="retain8">Запам’ятати</button></div></div>
+  <input type="file" id="upload8" hidden accept="image/png,image/jpeg,image/webp">
+  <div id="view8" hidden></div>
+  <div id="hints8"></div>
+  <form class="row" id="question8"><input id="ask8" aria-label="Запитання" maxlength="180" placeholder="Запитай про історію або фото"><button class="primary">Запитати</button></form>
+  <div id="answer8" aria-live="polite"></div>
+  <details id="teach8"><summary>Навчити за власним фото</summary><p>Дай назву об’єкту. Якщо він уже є в пам’яті, зображення пов’яжеться з наявним символом.</p>
+   <form id="imprint8" class="row"><input id="label8" placeholder="Наприклад, велосипед" maxlength="50" required><button>Запам’ятати</button></form>
+  </details>
+ </div>
+ <div class="panel section8">
+  <div class="spread"><h2>Спільна пам’ять</h2><button id="groups8" class="bare">Виведені символи ↗</button></div>
+  <form id="find8" class="row"><input list="terms8" id="term8" placeholder="Знайти поняття" aria-label="Поняття" autocomplete="off" maxlength="90"><datalist id="terms8"></datalist><button>Знайти</button></form>
+  <div id="path8"></div><div id="neighbors8"></div>
+  <div id="name8" hidden><small>Цей символ виник зі спільних ознак. Назва не обов’язкова.</small><form class="row" id="rename8"><input id="alias8" placeholder="Дати символу назву" maxlength="50" required><button>Назвати</button></form></div>
+  <details id="facts8"><summary>Додати зв’язок між символами</summary>
+   <p>Спробуй навчити двох вигаданих істот спільної властивості. Pip сам створить спільний символ.</p>
+   <form id="fact8"><div class="row"><input id="a8" placeholder="Хто або що" list="terms8" maxlength="60" required><input id="p8" placeholder="Наприклад, має" maxlength="50" required><input id="b8" placeholder="Ознака" list="terms8" maxlength="60" required></div><button>Додати факт</button></form>
+   <div id="notes8"></div>
+  </details>
+ </div>
+ </div>
+ <p id="status8" role="status"></p>
+</main>

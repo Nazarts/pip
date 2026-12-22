@@ -1,0 +1,152 @@
+{
+  "lesson_log": [
+    {
+      "stage": 0,
+      "index": 0,
+      "title": "Teacher showed A = 4, B = 3",
+      "note": "B has fewer objects than A. 24 → 8 possible explanations."
+    },
+    {
+      "stage": 0,
+      "index": 3,
+      "title": "Pip chose A = 5, B = 1",
+      "note": "B has fewer objects than A. 8 → 2 possible explanations."
+    },
+    {
+      "stage": 0,
+      "index": 1,
+      "title": "Pip chose A = 3, B = 3",
+      "note": "Both pictures have the same number. 2 → 1 possible explanations."
+    },
+    {
+      "stage": 1,
+      "title": "Join · 2 and 1 → 3",
+      "note": "3 programs fit. I am comparing short sequences of movements against the observed result."
+    },
+    {
+      "stage": 1,
+      "title": "Join · 1 and 3 → 4",
+      "note": "2 programs fit. I am comparing short sequences of movements against the observed result."
+    },
+    {
+      "stage": 1,
+      "title": "Join · 4 and 0 → 4",
+      "note": "2 programs fit. Start with the first picture. Bring in one for each object in the second."
+    },
+    {
+      "stage": 2,
+      "title": "Take away · 4 and 2 → 2",
+      "note": "7 programs fit. I am comparing short sequences of movements against the observed result."
+    },
+    {
+      "stage": 2,
+      "title": "Take away · 5 and 1 → 4",
+      "note": "1 programs fit. I am comparing short sequences of movements against the observed result."
+    },
+    {
+      "stage": 2,
+      "title": "Take away · 3 and 3 → 0",
+      "note": "1 programs fit. Start with the first picture. Remove one for each object in the second."
+    },
+    {
+      "stage": 3,
+      "title": "A new two-input operation",
+      "note": "I explored 1092 sequences. In 18 cases, every set had the same size. I can start at zero and join that size once per set."
+    },
+    {
+      "stage": 4,
+      "title": "Reuse intermediate totals",
+      "note": "I checked 221 cases of the optimized routine against the learned rule. Try unequal sets to see when I fall back."
+    }
+  ],
+  "discovery": {
+    "id": 0,
+    "laws": [
+      {
+        "closed": true,
+        "neutral": true,
+        "associative": true,
+        "checks": 343
+      },
+      {
+        "closed": false,
+        "neutral": false,
+        "associative": false,
+        "checks": 196
+      }
+    ],
+    "alphabet": [
+      1,
+      2,
+      3
+    ],
+    "explored": 1092,
+    "projections": 732,
+    "collisions": 716,
+    "candidates": 1536,
+    "grammarSize": 96,
+    "winner": {
+      "field": "kinds",
+      "value": 1,
+      "x": "first",
+      "n": "length",
+      "rule": {
+        "base": "zero",
+        "call": 0,
+        "a": "state",
+        "b": "input"
+      },
+      "support": 18,
+      "distinct": 18
+    }
+  },
+  "mixed_color_and_shape_pairs": 289,
+  "subtraction_underflow_correctly_declined": 136,
+  "equal_group_pixel_tests": 156,
+  "same_discovery_when_old_school_blank": true,
+  "unoptimized_0_to_36": 1369,
+  "optimized_0_to_128": 16641,
+  "mixed_triples_fallback": 990,
+  "swapped_action_order": true,
+  "withdrawal_only_refused": true,
+  "example": {
+    "value": 24,
+    "steps": [
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        12,
+        24
+      ]
+    ],
+    "plan": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        8,
+        4,
+        4
+      ]
+    ],
+    "plain": 7,
+    "x": 3,
+    "k": 8
+  }
+}

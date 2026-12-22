@@ -1,0 +1,3267 @@
+[
+  {
+    "seed": 7331,
+    "adaptive": {
+      "width": 4,
+      "params": 67,
+      "updates": 4284,
+      "ms": 1855.8,
+      "stages": [
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 318,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 2,
+        "overruledCorrect": 1,
+        "checks": 401,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 207,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 108,
+        "overruledCorrect": 5,
+        "checks": 551,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 38,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 9,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOne": {
+      "width": 1,
+      "params": 22,
+      "updates": 1088,
+      "ms": 1795.8,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 116,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 203,
+        "overruledCorrect": 0,
+        "checks": 707,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 7,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 27,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 1,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 1,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 98,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 214,
+        "overruledCorrect": 2,
+        "checks": 1042,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 9,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 1,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 9,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOneExtra": {
+      "width": 1,
+      "params": 22,
+      "updates": 4284,
+      "ms": 1803,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 135,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 185,
+        "overruledCorrect": 1,
+        "checks": 700,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 35,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 24,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 17,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 19,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 69,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 246,
+        "overruledCorrect": 5,
+        "checks": 922,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 4,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 19,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 4,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 2,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidth": {
+      "width": 4,
+      "params": 67,
+      "updates": 1088,
+      "ms": 1738.1,
+      "stages": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 264,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 56,
+        "overruledCorrect": 1,
+        "checks": 457,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 30,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 37,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 7,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 30,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 189,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 125,
+        "overruledCorrect": 4,
+        "checks": 547,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 24,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 5,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidthExtra": {
+      "width": 4,
+      "params": 67,
+      "updates": 4284,
+      "ms": 1920,
+      "stages": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 307,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 13,
+        "overruledCorrect": 1,
+        "checks": 412,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 38,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 31,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 38,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 235,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 82,
+        "overruledCorrect": 7,
+        "checks": 472,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 12,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 29,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 35,
+            "both": 38
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "adaptive": {
+      "width": 5,
+      "params": 82,
+      "updates": 4284,
+      "ms": 2078.7,
+      "stages": [
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 320,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 0,
+        "overruledCorrect": 1,
+        "checks": 399,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 232,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 83,
+        "overruledCorrect": 5,
+        "checks": 563,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 14,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 38,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 20,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOne": {
+      "width": 1,
+      "params": 22,
+      "updates": 1088,
+      "ms": 1730.3,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 123,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 196,
+        "overruledCorrect": 0,
+        "checks": 714,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 20,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 7,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 17,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 80,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 232,
+        "overruledCorrect": 2,
+        "checks": 1071,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOneExtra": {
+      "width": 1,
+      "params": 22,
+      "updates": 4284,
+      "ms": 1814.4,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 209,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 110,
+        "overruledCorrect": 0,
+        "checks": 575,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 8,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 32,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 9,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 163,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 153,
+        "overruledCorrect": 6,
+        "checks": 694,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 39,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 1,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 17,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 20,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 8,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidth": {
+      "width": 5,
+      "params": 82,
+      "updates": 1088,
+      "ms": 1837.4,
+      "stages": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 315,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 5,
+        "overruledCorrect": 1,
+        "checks": 404,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 35,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 257,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 61,
+        "overruledCorrect": 8,
+        "checks": 453,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 39,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 28,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 30,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidthExtra": {
+      "width": 5,
+      "params": 82,
+      "updates": 4284,
+      "ms": 1751.6,
+      "stages": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 313,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 7,
+        "overruledCorrect": 1,
+        "checks": 412,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 33,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 256,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 61,
+        "overruledCorrect": 7,
+        "checks": 504,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 38,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 20,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 37,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 1,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 19,
+    "adaptive": {
+      "width": 4,
+      "params": 67,
+      "updates": 4284,
+      "ms": 1936.1,
+      "stages": [
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 319,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 1,
+        "overruledCorrect": 1,
+        "checks": 400,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 214,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 102,
+        "overruledCorrect": 6,
+        "checks": 538,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 26,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 1,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 28,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOne": {
+      "width": 1,
+      "params": 22,
+      "updates": 1088,
+      "ms": 1944.8,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 168,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 152,
+        "overruledCorrect": 1,
+        "checks": 638,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 31,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 18,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 39,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 84,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 228,
+        "overruledCorrect": 2,
+        "checks": 1079,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 4,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOneExtra": {
+      "width": 1,
+      "params": 22,
+      "updates": 4284,
+      "ms": 1757.5,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 120,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 199,
+        "overruledCorrect": 0,
+        "checks": 996,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 120,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 195,
+        "overruledCorrect": 5,
+        "checks": 973,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidth": {
+      "width": 4,
+      "params": 67,
+      "updates": 1088,
+      "ms": 1675.8,
+      "stages": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 314,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 6,
+        "overruledCorrect": 1,
+        "checks": 405,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 34,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 209,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 106,
+        "overruledCorrect": 5,
+        "checks": 616,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 38,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 39,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 12,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidthExtra": {
+      "width": 4,
+      "params": 67,
+      "updates": 4284,
+      "ms": 2221.1,
+      "stages": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 310,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 10,
+        "overruledCorrect": 1,
+        "checks": 410,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 37,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 34,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 216,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 100,
+        "overruledCorrect": 6,
+        "checks": 550,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 36,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 37,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 4,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 19,
+            "both": 38
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 37,
+    "adaptive": {
+      "width": 5,
+      "params": 82,
+      "updates": 4284,
+      "ms": 1930.7,
+      "stages": [
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 290,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 30,
+        "overruledCorrect": 1,
+        "checks": 429,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 35,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 39,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 16,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 218,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 97,
+        "overruledCorrect": 5,
+        "checks": 533,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 7,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 33,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 19,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOne": {
+      "width": 1,
+      "params": 22,
+      "updates": 1088,
+      "ms": 1918.4,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 109,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 210,
+        "overruledCorrect": 0,
+        "checks": 776,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 7,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 22,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 83,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 229,
+        "overruledCorrect": 2,
+        "checks": 954,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 37,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 6,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOneExtra": {
+      "width": 1,
+      "params": 22,
+      "updates": 4284,
+      "ms": 1739.8,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 243,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 77,
+        "overruledCorrect": 1,
+        "checks": 493,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 27,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 38,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 2,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 18,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 180,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 137,
+        "overruledCorrect": 7,
+        "checks": 667,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 34,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 36,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 20,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 29,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 34,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 5,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 22,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidth": {
+      "width": 5,
+      "params": 82,
+      "updates": 1088,
+      "ms": 1945.7,
+      "stages": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 316,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 4,
+        "overruledCorrect": 1,
+        "checks": 407,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 36,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 209,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 106,
+        "overruledCorrect": 5,
+        "checks": 607,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 39,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 10,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidthExtra": {
+      "width": 5,
+      "params": 82,
+      "updates": 4284,
+      "ms": 2202.5,
+      "stages": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 310,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 10,
+        "overruledCorrect": 1,
+        "checks": 409,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 32,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 38,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 234,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 83,
+        "overruledCorrect": 7,
+        "checks": 514,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 38,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 4,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 32,
+            "both": 38
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "adaptive": {
+      "width": 4,
+      "params": 67,
+      "updates": 4284,
+      "ms": 2025.1,
+      "stages": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 311,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 9,
+        "overruledCorrect": 1,
+        "checks": 408,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 31,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 215,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 101,
+        "overruledCorrect": 6,
+        "checks": 527,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 1,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 38,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 7,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 9,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOne": {
+      "width": 1,
+      "params": 22,
+      "updates": 1088,
+      "ms": 1974.6,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 127,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 193,
+        "overruledCorrect": 1,
+        "checks": 685,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 20,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 27,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 111,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 203,
+        "overruledCorrect": 4,
+        "checks": 839,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 17,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 14,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 0,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedOneExtra": {
+      "width": 1,
+      "params": 22,
+      "updates": 4284,
+      "ms": 1970.3,
+      "stages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 208,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 112,
+        "overruledCorrect": 1,
+        "checks": 545,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 11,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 15,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 22,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 160,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 154,
+        "overruledCorrect": 4,
+        "checks": 819,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 6,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 24,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 11,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidth": {
+      "width": 4,
+      "params": 67,
+      "updates": 1088,
+      "ms": 1927.4,
+      "stages": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 291,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 29,
+        "overruledCorrect": 1,
+        "checks": 430,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 34,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 18,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 39,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 212,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 103,
+        "overruledCorrect": 5,
+        "checks": 560,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 0,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 37,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 0,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 15,
+            "both": 38
+          }
+        }
+      }
+    },
+    "fixedFinalWidthExtra": {
+      "width": 4,
+      "params": 67,
+      "updates": 4284,
+      "ms": 1787,
+      "stages": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "normal": {
+        "tested": 320,
+        "neural": 317,
+        "symbolic": 319,
+        "hybrid": 319,
+        "abstain": 1,
+        "rescued": 3,
+        "overruledCorrect": 1,
+        "checks": 402,
+        "unranked": 1434,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 40,
+            "both": 39
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 37,
+            "both": 40
+          },
+          "octagon": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          }
+        }
+      },
+      "stress": {
+        "tested": 320,
+        "neural": 268,
+        "symbolic": 310,
+        "hybrid": 310,
+        "abstain": 10,
+        "rescued": 48,
+        "overruledCorrect": 6,
+        "checks": 452,
+        "unranked": 1381,
+        "perClass": {
+          "circle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "triangle": {
+            "n": 40,
+            "net": 40,
+            "both": 38
+          },
+          "square": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rectangle": {
+            "n": 40,
+            "net": 40,
+            "both": 40
+          },
+          "rhombus": {
+            "n": 40,
+            "net": 25,
+            "both": 40
+          },
+          "pentagon": {
+            "n": 40,
+            "net": 39,
+            "both": 37
+          },
+          "hexagon": {
+            "n": 40,
+            "net": 21,
+            "both": 37
+          },
+          "octagon": {
+            "n": 40,
+            "net": 23,
+            "both": 38
+          }
+        }
+      }
+    }
+  }
+]

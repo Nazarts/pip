@@ -1,0 +1,301 @@
+{
+  "baseline_school_interface": 0,
+  "stages": [
+    {
+      "regular": 28,
+      "lessons": 14,
+      "relations": 100,
+      "sequences": 5,
+      "rules": 4,
+      "bytes": 27617,
+      "transfer": {
+        "passed": 14,
+        "total": 14,
+        "misses": []
+      }
+    },
+    {
+      "regular": 56,
+      "lessons": 28,
+      "relations": 273,
+      "sequences": 7,
+      "rules": 9,
+      "bytes": 32503,
+      "transfer": {
+        "passed": 28,
+        "total": 28,
+        "misses": []
+      }
+    },
+    {
+      "regular": 84,
+      "lessons": 42,
+      "relations": 353,
+      "sequences": 12,
+      "rules": 23,
+      "bytes": 35353,
+      "transfer": {
+        "passed": 42,
+        "total": 42,
+        "misses": []
+      }
+    },
+    {
+      "regular": 112,
+      "lessons": 56,
+      "relations": 409,
+      "sequences": 12,
+      "rules": 32,
+      "bytes": 37381,
+      "transfer": {
+        "passed": 56,
+        "total": 56,
+        "misses": []
+      }
+    }
+  ],
+  "arithmetic_generated": {
+    "passed": 125,
+    "total": 125,
+    "misses": []
+  },
+  "held_out_questions": [
+    [
+      [
+        "Count ● ● ● ● ● ● ●",
+        "7"
+      ],
+      [
+        "What comes before 9?",
+        "8"
+      ],
+      [
+        "Which is greater, 10 or 3?",
+        10
+      ],
+      [
+        "What comes before z?",
+        "y"
+      ],
+      [
+        "Is o a vowel?",
+        "yes"
+      ],
+      [
+        "Blend f i s h",
+        "fish"
+      ],
+      [
+        "What color is a strawberry?",
+        "red"
+      ],
+      [
+        "Odd one out train, cherry, bus",
+        "cherry"
+      ],
+      [
+        "Opposite of near",
+        "far"
+      ],
+      [
+        "Which sense uses the ears?",
+        "hearing"
+      ],
+      [
+        "What comes after night?",
+        "morning"
+      ],
+      [
+        "What comes before Monday?",
+        "sunday"
+      ],
+      [
+        "Lion is below Bird. Where is Bird relative to Lion?",
+        "above"
+      ],
+      [
+        "Next pattern sun rain rain sun rain rain",
+        "sun"
+      ]
+    ],
+    [
+      [
+        "Write nineteen in digits",
+        19
+      ],
+      [
+        "Six plus nine",
+        15
+      ],
+      [
+        "20 - 11",
+        9
+      ],
+      [
+        "8 tens and 5 ones",
+        85
+      ],
+      [
+        "Ben has 9 cars and gets 8 more. How many now?",
+        17
+      ],
+      [
+        "How many sides does a hexagon have?",
+        6
+      ],
+      [
+        "Does a pine need light?",
+        "yes"
+      ],
+      [
+        "Does an owl have feathers?",
+        "yes"
+      ],
+      [
+        "Word class of house",
+        "noun"
+      ],
+      [
+        "Find the verb in The cat sleeps",
+        "sleeps"
+      ],
+      [
+        "Find the adjective in A soft ball",
+        "soft"
+      ],
+      [
+        "Sentence type The boy smiles.",
+        "statement"
+      ],
+      [
+        "What is a grandmother?",
+        "grandparent"
+      ],
+      [
+        "Where does a teacher work?",
+        "school"
+      ]
+    ],
+    [
+      [
+        "Write 671 in words",
+        "six hundred seventy one"
+      ],
+      [
+        "6 groups of 7",
+        42
+      ],
+      [
+        "Half of 32",
+        16
+      ],
+      [
+        "What comes before May?",
+        "april"
+      ],
+      [
+        "Convert 9 hours to minutes",
+        540
+      ],
+      [
+        "Convert 12 meters to centimeters",
+        1200
+      ],
+      [
+        "Convert 8 liters to milliliters",
+        8000
+      ],
+      [
+        "Plural of story",
+        "stories"
+      ],
+      [
+        "Past tense of swim",
+        "swam"
+      ],
+      [
+        "Ana finds a key in the shed. What does Ana find?",
+        "key"
+      ],
+      [
+        "Where does a fox live?",
+        "forest"
+      ],
+      [
+        "What comes after larva?",
+        "pupa"
+      ],
+      [
+        "Where does paper come from?",
+        "wood pulp"
+      ],
+      [
+        "Tom is older than Ada. Ada is older than Ben. Is Ben older than Tom?",
+        "no"
+      ]
+    ],
+    [
+      [
+        "9 times 7",
+        63
+      ],
+      [
+        "Share 42 among 7",
+        6
+      ],
+      [
+        "5/8 of 40",
+        25
+      ],
+      [
+        "5 boxes of 7 pens. I give away 6. How many are left?",
+        29
+      ],
+      [
+        "Perimeter of a 9 by 6 rectangle",
+        30
+      ],
+      [
+        "Area of a 9 by 4 rectangle",
+        36
+      ],
+      [
+        "Minutes from 23:50 to 00:15",
+        25
+      ],
+      [
+        "I pay 100 for 6 pens at 12 each. What change?",
+        28
+      ],
+      [
+        "What do flowers do?",
+        "help flowering plants reproduce"
+      ],
+      [
+        "What does liquid water freeze into?",
+        "ice"
+      ],
+      [
+        "Can strong sunlight lead to faster evaporation?",
+        "yes"
+      ],
+      [
+        "Is Warsaw in Europe?",
+        "yes"
+      ],
+      [
+        "Alex is in the library. Then he goes to the farm. Where is Alex now?",
+        "farm"
+      ],
+      [
+        "Why does a whale need water?",
+        "whale → mammal → animal → living thing → water"
+      ]
+    ]
+  ],
+  "pixel_counting": {
+    "passed": 39,
+    "total": 39
+  },
+  "integration": "Passed four reloads, preserved Playground brain, custom fact transfer, prior pen, question and file skills, pause and resume."
+}

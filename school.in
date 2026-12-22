@@ -1,0 +1,24 @@
+<main class="page wrap" id="school" hidden>
+ <div class="spread intro"><div><h1>Primary school</h1><p id="overview5"></p></div>
+ <div class="row"><button id="countPicture5"><i data-i="box"></i>Count a picture</button><button id="custom5"><i data-i="pen"></i>Teach a fact</button><button class="primary" id="review5"><i data-i="tick"></i>Test Pip</button></div></div>
+ <div class="layout5">
+  <section class="panel desk5">
+   <div class="spread notehead5"><h2>Pip’s notebook</h2><button class="bare" id="prompts5">Try a question <i data-i="arrow"></i></button></div>
+   <div id="paper5">
+    <div id="asked5"></div>
+    <div id="diagram5"></div>
+    <div id="why5"></div><div id="result5" role="status"></div>
+   </div>
+   <form id="ask5" class="row"><input id="query5" aria-label="Ask Pip a school question" placeholder="Ask Pip a question…" required maxlength="220"><button class="primary">Ask <i data-i="arrow"></i></button></form>
+   <div class="row" id="samples5"></div>
+  </section>
+  <section class="panel roadmap5">
+   <div class="spread"><h2>Learning path</h2><span id="grade5"></span></div>
+   <progress id="progress5" max="56" value="0"></progress>
+   <div id="units5"></div>
+   <div class="row" id="controls5"><button id="step5">One lesson</button><button id="run5" class="primary">Start learning</button></div>
+   <div id="status5" role="status"></div>
+  </section>
+ </div>
+ <div id="foot5" class="spread"><small id="memory5"></small><button class="bare" id="guide5"><i data-i="help"></i>How it learns</button></div>
+</main>

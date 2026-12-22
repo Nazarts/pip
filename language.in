@@ -1,0 +1,23 @@
+<main id="language" class="wrap page" hidden>
+ <div class="intro spread"><div><h1>Language lab</h1><p>Speak to Pip and follow the signals it sends to the world.</p></div>
+ <div class="row"><button id="course4"><i data-i="book"></i>Lessons</button><button id="teacher4" class="primary"><i data-i="seed"></i>Teach Pip</button></div></div>
+ <div id="lgrid">
+  <section class="panel" id="paper">
+    <div class="spread bar4"><h2>Whiteboard</h2><div class="row"><button class="bare" id="files4">Files (0)</button><button id="inspect4">Edit in Concepts <i data-i="arrow"></i></button></div></div>
+    <div id="sheet4"><canvas width="640" height="380" aria-label="Pen marks" id="ink4"></canvas><span id="idle4">Ask Pip to draw a shape.</span></div>
+    <div class="spread bar4 bottom4"><span id="feedback4"></span><button class="bare" id="replay4"><i data-i="play"></i>Replay pen</button></div>
+  </section>
+  <section class="panel" id="output4">
+    <div class="spread bar4"><h2>Output channel</h2><button class="bare" id="history4">History</button></div>
+    <div id="latest4"><small>YOU</small><div id="heard4"></div><div id="intent4"></div></div>
+    <div class="spread proto4"><small>OUTGOING MESSAGES</small><button class="bare" id="json4">View JSON</button></div>
+    <div id="packets4" tabindex="0"></div>
+  </section>
+ </div>
+ <section class="panel" id="dialog4">
+   <div id="response4" role="status"></div>
+   <form id="speak4" class="row"><input required id="prompt4" maxlength="240" autocomplete="off" aria-label="Sentence" placeholder="Try “Draw a purple circle.”"><button class="primary">Send <i data-i="arrow"></i></button></form>
+   <div id="ideas4" class="row"></div>
+ </section>
+ <div class="spread" id="notes4"><small id="trained4"></small><button class="bare" id="help4"><i data-i="help"></i>How it works</button></div>
+</main>

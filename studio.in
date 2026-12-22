@@ -1,0 +1,40 @@
+<main id="studio" class="wrap page" hidden>
+  <div class="intro spread">
+    <div><h1>Concept studio</h1><p>Teach a rule, draw its meaning, then see what Pip recognizes.</p></div>
+    <div class="row"><button id="lessons"><i data-i="book"></i>Lessons</button><button id="examine" class="primary"><i data-i="seed"></i>Test Pip</button></div>
+  </div>
+  <div class="labGrid">
+    <section class="panel" id="visualPad">
+      <div class="spread tools"><h2>Visual layer</h2>
+        <div class="row"><button id="newSketch"><i data-i="pen"></i>Sketch</button>
+          <button id="upload"><i data-i="up"></i>Image</button>
+          <input id="picture" hidden type="file" accept="image/png,image/jpeg,image/webp">
+        </div>
+      </div>
+      <div id="stage"><canvas id="geometry" width="1280" height="760" aria-label="Interactive geometry. Drag the corners or choose Sketch."></canvas>
+        <div id="surfaceNote"></div>
+      </div>
+      <div class="spread tools" id="drawTools">
+        <div id="inks" class="row"></div>
+        <div class="row"><button id="rotate" title="Rotate by 15 degrees">↻ 15°</button>
+          <button id="undo" hidden>Undo</button><button id="fromRule"><i data-i="step"></i>Draw rule</button>
+        </div>
+      </div>
+      <div class="metrics" id="metrics"></div>
+    </section>
+    <section class="panel" id="meaning">
+      <div class="spread"><h2>Concept layer</h2><span id="match"></span></div>
+      <select aria-label="Target concept" id="target"></select>
+      <p id="definition"></p>
+      <div id="proof"></div>
+      <div class="sectionLabel">Also matches</div>
+      <div class="row" id="related"></div>
+      <div class="spread" id="linkRow"><button id="remember" class="bare">+ Save example</button><button class="bare" id="gallery">Examples</button></div>
+    </section>
+  </div>
+  <section class="panel" id="talk">
+    <div id="answer" role="status"></div>
+    <form id="instruction" class="row"><input aria-label="Teach a definition, ask a question or request a drawing" maxlength="240" id="sentence" required placeholder="A square is a quadrilateral with equal sides and four right angles."><button class="primary">Send <i data-i="arrow"></i></button></form>
+    <div class="row" id="ideas"><button class="bare" id="imageRule">Teach from image</button><button class="bare" id="nameAs">Add alias</button><button class="bare" id="examples">Try a sentence</button><button class="bare" id="conceptHelp"><i data-i="help"></i>How it works</button></div>
+  </section>
+</main>

@@ -1,0 +1,6 @@
+numpy==2.3.5
+pyarrow==27.0.0
+Pillow==13.0.0
+scikit-learn==1.8.0
+ai-edge-litert==2.5.0
+playwright==1.62.0

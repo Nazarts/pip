@@ -1,0 +1,25 @@
+{
+  "training": {
+    "patterns": 20,
+    "pen_demo_points": [
+      2,
+      4
+    ],
+    "files": 2
+  },
+  "draw_and_check": {
+    "triangle": 5,
+    "quadrilateral": 5,
+    "rectangle": 5,
+    "rhombus": 5,
+    "square": 5,
+    "pentagon": 5,
+    "hexagon": 5,
+    "octagon": 5,
+    "equilateral triangle": 5,
+    "regular hexagon": 5,
+    "circle": 5
+  },
+  "image_recall_max_corner_error_px": 1.41,
+  "integration": "Passed cold start, role separation, new name, new verb, lost and restored motor skill, image recall, output event, text download, reload and rejection checks."
+}

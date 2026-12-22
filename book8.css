@@ -1,0 +1,23 @@
+#book8{padding-top:24px;max-width:1240px}#book8 .intro{margin-bottom:19px}#book8 .row,#book8 .spread{flex-wrap:wrap}
+#book8 button,#book8 input,#book8 select{font-size:14px;padding:9px 12px}#book8 .bare{padding:6px 0}
+#book8 .columns8{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:18px;align-items:start}
+.section8{padding:21px;display:flex;flex-direction:column;gap:15px;min-width:0}
+#book8 #lesson8{flex:1;min-width:0;font-size:16px}#book8 form{margin:0}
+#scene8{display:flex;gap:13px}#frame8{width:36%;border-radius:13px;background:#e9f0ec;display:grid;place-items:center;color:#487265;position:relative;overflow:hidden;min-height:155px;cursor:pointer}
+#pic8{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}
+#text8{flex:1;resize:vertical;min-width:0;font-family:inherit;font-size:17px;line-height:1.55;color:#1d3737;background:#f8f9f6;padding:12px 15px;border:1px solid #e2e8e1;border-radius:13px}
+#view8,#answer8,#path8{border-radius:13px;background:#eef4f8;padding:13px 16px;overflow-wrap:anywhere}#view8 small,#answer8 small,#path8 small{display:block;margin-top:4px}
+#answer8{background:#e2f4ea;color:#105747}#answer8 strong{font-size:20px}
+#path8{background:#163e3c;color:white}#path8 small{color:#c6e4db}#path8 h2{font-size:23px;color:#fff;margin:0}
+#hints8,#neighbors8,#notes8,#fact8,#name8{display:flex;flex-direction:column;gap:7px}
+#book8 #hints8 button{justify-content:start;background:#f5f7f5;border:none;text-align:left;font-weight:500}#book8 #hints8 button:hover{background:#e1f2eb}
+#neighbors8{overflow:auto;max-height:348px}#neighbors8 .relation8{display:flex;align-items:center;justify-content:space-between;gap:9px;border-bottom:1px solid #ebefeb;padding:4px 0;overflow-wrap:anywhere}
+#book8 .relation8 button,#book8 .link8{color:#12604f;background:#e5f4ed;border:none;padding:6px 10px;max-width:64%;text-align:left;overflow-wrap:anywhere}
+#book8 summary{cursor:pointer;color:var(--teal);font-weight:600;font-size:14px}#book8 details p{margin:10px 0;font-size:14px}
+#book8 .relation8 small{font-size:12px}#book8 #status8{margin-top:13px;color:#93560f}
+#photoGrid8{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-height:56vh;overflow:auto}#photoGrid8 button{padding:0;display:block;overflow:hidden}#photoGrid8 img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+#symbolList8{overflow:auto;max-height:55vh}#symbolList8 button{display:block;margin:8px 0;width:100%;text-align:left}#symbolList8 small{display:block;overflow-wrap:anywhere}
+@media(min-width:1111px){header .top .brand span{display:none}#labs button{padding:7px 10px}}
+@media(max-width:1110px){#book8 .columns8{grid-template-columns:1fr 1fr}.section8{padding:15px}#text8{font-size:15px}}
+@media(max-width:880px){#book8 .columns8{grid-template-columns:1fr}#labs{display:flex;flex-wrap:wrap}#book8 h1{font-size:26px}#book8 #text8{font-size:16px;padding:10px}#book8 .intro{gap:12px}}
+@media(max-width:560px){#labs{display:flex;flex-wrap:wrap;justify-content:center}#labs button{padding:6px 8px}#book8 #scene8{display:grid;grid-template-columns:1fr}#frame8{width:100%;min-height:145px}#text8{width:100%}#book8 .row{gap:7px}#book8 button{padding:8px 9px}#book8 .intro p{font-size:13px}#book8 #fact8 .row{display:grid;grid-template-columns:1fr}}

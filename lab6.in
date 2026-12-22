@@ -1,0 +1,30 @@
+<main id="discovery" class="wrap page" hidden>
+ <div class="intro spread">
+ <div><h1>Number discovery</h1><p>From matching objects to finding a shorter way to count.</p></div>
+ <div class="row"><button id="log6"><i data-i="book"></i>Lab notes</button><button id="teach6" class="primary">Run lessons</button></div>
+ </div>
+ <div id="layout6">
+  <section class="panel" id="work6">
+    <div id="tabs6"><button data-mode6="0">Compare</button><button data-mode6="1">Join</button><button data-mode6="2">Take away</button><button data-mode6="3">Find a pattern</button></div>
+    <div id="visual6">
+     <h2 id="prompt6"></h2>
+     <div id="cards6"></div>
+     <div id="caption6"></div>
+    </div>
+    <div id="controls6">
+     <div id="fields6"></div>
+     <div class="spread"><div class="row"><button class="bare" id="vary6">Change the pictures</button><button class="bare" id="label6">Teach this pair</button></div><button id="go6" class="primary">Ask Pip</button></div>
+    </div>
+  </section>
+  <section class="panel" id="proof6">
+   <div class="spread"><h2>Pip’s reasoning</h2><span id="badge6"></span></div>
+   <div id="solution6" aria-live="polite"></div>
+   <div class="spread" id="evidence6"><small></small><button class="bare" id="details6">Inspect</button></div>
+  </section>
+ </div>
+ <section class="panel" id="course6">
+  <div class="spread"><div><h2 id="heading6">Learning record</h2><p id="status6" role="status"></p></div><button id="step6">One lesson</button></div>
+  <div id="stages6"></div>
+ </section>
+ <div class="spread" id="foot6"><button class="bare" id="help6"><i data-i="help"></i>How the experiment works</button><button class="bare" id="reset6">Reset discovery</button></div>
+</main>

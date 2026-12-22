@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pip 0.9 · Learning Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#202f2c;font:15px/1.48 'Inter','Segoe UI',Arial,sans-serif;--teal:#096d58;--muted:#61716b;--line:#dfe5df}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,input,select{border:1px solid var(--line);background:white;padding:10px 14px;border-radius:10px;font-weight:550}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .18s,transform .18s}button:hover{background:#eef5f1}button:active{transform:translateY(1px)}button:disabled,select:disabled,input:disabled{opacity:.53;cursor:default}input{min-width:0;font-weight:400;flex:1}
+:focus-visible{outline:3px solid #5cc2af;outline-offset:2px}h1,h2,h3,p{margin:0}h1{font-size:31px;letter-spacing:-1.2px;line-height:1.25}h2{font-size:19px;letter-spacing:-.55px}h3{font-size:15px}p,small,.muted{color:var(--muted)}small{font-size:13px}svg.ico{width:19px;height:19px;flex:none;stroke-width:1.85;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+header{background:#fff;border-bottom:1px solid var(--line)}.wrap{max-width:1260px;width:92%;margin:auto}.row,.spread,.line,.brand{display:flex;align-items:center;gap:10px}.spread{justify-content:space-between}.top{height:76px}.brand{font-size:26px;font-weight:740;letter-spacing:-1px}.brand span{font-weight:500;letter-spacing:-.2px;font-size:15px;color:var(--muted);padding-left:16px;border-left:1px solid #dae2db;margin-left:6px}
+.bare{background:transparent;border:0;padding:6px;color:var(--teal);font-size:14px}.square{padding:10px}.status{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;margin-right:10px}.status.bad{color:#b33d32}.page{padding:32px 0 50px}.intro{margin-bottom:24px}.intro p{margin-top:6px}.grid{display:grid;grid-template-columns:minmax(0,2.08fr) minmax(326px,1fr);gap:22px}
+.panel{background:white;border:1px solid var(--line);box-shadow:0 3px 5px #12342704;border-radius:20px;overflow:hidden}
+.left{display:flex;flex-direction:column}.box{background:linear-gradient(#daf1ea,#e9f6ed 64%,#dbefe5);position:relative;isolation:isolate;display:flex;align-items:center;flex-direction:column;justify-content:center;flex:1;padding:10px 0 18px;min-height:404px;overflow:hidden}
+.box:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#558e771d 1px,transparent 1.4px);background-size:20px 20px;z-index:-1}
+.boxTop{position:relative;z-index:3;width:100%;padding:7px 21px 0;flex-wrap:wrap}.boxTop h2{font-size:17px}.boxTop button{font-size:13px;padding:7px 11px;background:#ffffffad;border-color:#fff9}.boxTop button:hover{background:white}
+#world{width:100%;aspect-ratio:2.36;position:relative;max-width:960px;margin:-3px 0 3px}
+#world:before{content:"";position:absolute;left:6%;right:6%;height:80%;top:13%;background:radial-gradient(ellipse,#f8fff8be,#fff2 75%);border:1px dashed #629c893f;border-radius:50%}
+.toy,#bot{position:absolute;transform:translate(-50%,-50%);border:0;background:none;padding:0;width:15%;aspect-ratio:1;z-index:2;border-radius:22%}.toy:before,#bot:before{content:"";position:absolute;width:85%;height:16%;bottom:2%;left:8%;border-radius:50%;background:radial-gradient(#395e5380,#395e5300 67%);filter:blur(3px)}
+.toy canvas{width:100%;position:absolute;inset:0;transition:transform .22s}.toy:hover canvas{transform:translateY(-5%)}
+.toy[aria-pressed=true]:after{content:"";position:absolute;inset:-5%;border-radius:18%;border:2px dashed #218970;background:#ffffff25;z-index:-1}
+.toy[aria-pressed=true] .pin{display:grid;place-items:center;background:#08735a;color:white;border-radius:50%;position:absolute;top:-10%;right:-10%;width:23%;aspect-ratio:1;box-shadow:0 0 0 3px #e3f5ec}.pin{display:none}.pin svg{width:65%;height:65%;stroke-width:3}
+#bot{left:50%;top:34%;width:21%;pointer-events:none;z-index:1}#bot svg{position:relative;width:100%;overflow:visible;filter:drop-shadow(1px 5px 3px #1c615128)}
+#bot .eyes{transform-origin:50% 41%;animation:blink 5s infinite}#bot .head{transform-origin:50% 53%;transition:transform .35s}.running #bot .light{fill:#ffee81;filter:drop-shadow(0 0 5px #ffec76)}
+@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.05)}}
+#speech{display:flex;align-items:center;gap:10px;position:relative;max-width:92%;padding:10px 17px;border-radius:16px;background:#ffffffee;box-shadow:0 2px 6px #2658450a;font-size:14px;min-height:44px;overflow-wrap:anywhere}
+#speech b{color:#0c745c;letter-spacing:.2px}.controls{padding:19px 23px 21px}.tabs{gap:20px;border-bottom:1px solid var(--line);margin-bottom:18px}.tabs button{border:0;border-radius:0;padding:0 0 13px;background:none;font-size:14px;color:var(--muted);position:relative}.tabs [aria-selected=true]{color:var(--teal)}.tabs [aria-selected=true]:after{content:'';height:2.5px;background:var(--teal);position:absolute;bottom:-1px;width:100%}#form{margin-top:10px;align-items:stretch}#form>*{font-size:14px}.primary{background:var(--teal);color:#fff;border-color:transparent}.primary:hover{background:#045545}.stop{background:#a74035}.stop:hover{background:#923628}
+.rail{display:flex;flex-direction:column;gap:18px;min-width:0}.pad{padding:22px}.tag{border-radius:30px;font-size:12px;padding:4px 10px;background:#eef2ed;color:#596761;display:flex;align-items:center;gap:6px;font-weight:600}.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}.running .tag{background:#d7f7e6;color:#097756}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0 19px}.stat{border-right:1px solid var(--line);text-align:center}.stat:last-child{border:0}.stat b{display:block;font-size:26px;letter-spacing:-.7px;line-height:1.2}.stat small{display:block;margin-top:4px}
+#run{flex:1;height:47px}.speed{font-size:13px;margin-top:16px;color:var(--muted)}.speed select{font-size:13px;border:0;padding:3px 4px;color:#34453f}.feed{flex:1;display:flex;flex-direction:column}.events{margin-top:15px;display:grid;gap:14px}.event{display:flex;align-items:flex-start;gap:11px;min-width:0}.event>div{flex:1;min-width:0}.event p{font-size:13px;overflow-wrap:anywhere;line-height:1.38}.event b{font-size:14px;line-height:1.4}.event time{color:#788680;font-size:11px;white-space:nowrap}.badge{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:11px;background:#dff5eb;color:#087359}.trial{background:#eee8fc;color:#7548bb}.check{background:#e3eeff;color:#2b66c0}.seed{background:#fff0d5;color:#9b6617}
+dialog{border:1px solid var(--line);border-radius:20px;width:min(560px,94%);padding:24px;color:inherit;max-height:86vh;box-shadow:0 20px 120px #102b2b30}dialog::backdrop{background:#14342f55;backdrop-filter:blur(3px)}#content{margin-top:15px}#content p{font-size:14px;margin:6px 0 12px}#content label{display:grid;gap:5px;margin-top:13px;font-weight:600;font-size:14px}#content input,#content select{width:100%}.actions{margin:18px 0;flex-wrap:wrap}.memory{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}.memory strong{font-size:16px}.danger{color:#ac4338}.note{background:#f1f6f2;padding:11px 14px;border-radius:12px;font-size:13px;margin-top:12px}.note p:last-child{margin-bottom:0}.error{color:#a33b29;font-size:14px}
+#foot{padding:13px 1px;font-size:13px;color:var(--muted)}#foot .ico{width:16px}#info{flex-shrink:0}.hint{font-size:14px}
+@media(max-width:960px){.wrap{width:95%}.grid{gap:14px;grid-template-columns:minmax(0,1.8fr) minmax(286px,1fr)}.pad,.controls{padding:16px}.tabs{gap:13px}.tabs button{font-size:13px}.row{gap:7px}.box{min-height:345px}.tabs svg{display:none}.toy{width:16%}}
+@media(max-width:795px){.grid{display:flex;flex-direction:column}.wrap{max-width:660px;width:94%}.page{padding-top:20px}.intro{margin-bottom:17px}.top{height:64px}.brand span{display:none}.box{min-height:0}#world{margin:3% 0;aspect-ratio:2.1}.rail{gap:14px}.intro h1{font-size:26px}.intro p{font-size:14px}#stats{margin:16px 0}.status{font-size:12px;margin:0}.boxTop{padding:4px 14px 0}.boxTop h2{font-size:15px}#speech{font-size:13px;padding:9px 12px}#form{flex-wrap:wrap}#form input{min-width:110px}#form>*{padding:10px}.controls{padding:15px}.tabs{margin-bottom:12px;justify-content:space-between;gap:6px}.tabs button{font-size:13px}.brand{font-size:23px}.top button{font-size:13px;padding:9px}.top .ico{width:17px;height:17px}.hint{font-size:13px}.top .row{gap:6px}#foot{flex-wrap:wrap}.top .status svg{display:none}#bot{width:23%}.toy{width:17%}}
+@media(max-width:435px){.top .brand{gap:4px}.top .status{max-width:92px;line-height:1.2}.top button .ico.mem{display:none}.controls #form>*{font-size:13px;padding:9px}.top .row{gap:5px}.tabs button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#progress{display:block;width:100%;text-align:left;padding:10px 12px;margin-top:13px;font-size:13px;background:#f3f7f4;border:none;color:#326355}
+#progress:hover{background:#e7f3eb}progress{width:100%;height:5px;display:block;margin:7px 0 2px;accent-color:#15916f;border:0;background:#d6e5db;border-radius:8px;overflow:hidden}
+progress::-webkit-progress-bar{background:#d6e5db}progress::-webkit-progress-value{background:#15916f}
+#insights{margin:12px 0;padding-bottom:12px;border-bottom:1px solid var(--line);min-height:75px}
+.inference{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px;font-size:14px;overflow-wrap:anywhere}
+.inference span{font-size:12px;border-radius:9px;padding:3px 8px}
+.solved{background:#def4e8;color:#086249}.maybe{background:#fff0d2;color:#895504}
+#stats{margin:15px 0}.feed .events{min-height:102px}.pad{padding:19px}
+#preview{text-align:center;background:#edf8f2;border-radius:14px;padding:10px}
+#preview canvas{width:104px}.choices{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
+.choices button{font-size:13px;padding:7px 4px;min-width:0;flex-direction:column}
+.choices canvas{width:75%;max-width:62px}.choices [aria-pressed=true]{outline:2px solid #108368;background:#f1faf5}
+.dot{height:25px;width:25px;border-radius:50%}
+.lesson{margin:13px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}summary{cursor:pointer;font-weight:bold}
+#course{font-size:14px}.done{color:var(--teal)}
+@media(max-width:480px){.boxTop .row{gap:5px}.boxTop button{padding:6px 8px}.choices button{font-size:11px}dialog{padding:16px}.tabs button{font-size:12px}.intro p{max-width:360px}}
+
+#challenge{white-space:nowrap;color:var(--teal);font-size:14px}
+#question{text-align:center;font-size:21px;font-weight:600;margin:16px auto}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#e4f4ee;border-radius:16px;padding:28px 12px}
+#cards canvas{width:100%;border-radius:18px}
+@media(max-width:560px){.intro{align-items:flex-start}.intro h1{font-size:23px}.intro p{font-size:13px}#challenge{padding:8px}#challenge svg{display:none}}
+/*STUDIO*/
+</style></head><body>
+<header><div class="wrap spread top"><div class="brand">
+<svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><g fill="#08765b"><rect x="1" y="9" width="38" height="28" rx="12"/><circle cx="20" cy="4" r="3"/><path d="M19 5h2v7h-2z"/></g><rect x="7" y="15" width="26" height="16" rx="8" fill="#eaffe6"/><path d="M15 21v4m10-4v4" stroke="#105846" stroke-width="3.8" stroke-linecap="round"/></svg>
+Pip<span>Learning Lab · 0.9</span></div>
+<nav id="labs"><button id="selectTab">Відбір</button><button id="bookTab">Світ</button><button id="mindTab">Hybrid</button><button id="discoveryTab">Discovery</button><button id="schoolTab">School</button><button id="languageTab">Language</button><button id="conceptTab">Concepts</button><button id="toyTab">Playground</button></nav><div class="row"><div id="save" class="status" role="status"></div><button id="memory"><i data-i="book"></i>Memory</button><button id="settings" class="square" title="Settings" aria-label="Settings"><i data-i="settings"></i></button></div></div></header>
+<!--STUDIO-->
+<main class="wrap page" id="playground" hidden>
+<div class="intro spread"><div><h1>Learning playground</h1><p>Teach Pip with short phrases and watch it work out what each word means.</p></div><button id="challenge"><i data-i="seed"></i>Test Pip</button></div>
+<div class="grid"><section class="panel left">
+<div class="box">
+<div class="spread boxTop"><h2 class="row"><i data-i="box"></i>Action box</h2><div class="row"><button id="arrange">Arrange</button><button id="shuffle"><i data-i="shuffle"></i>Shuffle</button></div></div>
+<div id="world">
+<div id="bot">
+<svg viewBox="0 0 180 180" role="img" aria-label="Pip, a small white robot">
+<defs>
+<linearGradient id="shell" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset=".64" stop-color="#f8fbf5"/><stop offset=".94" stop-color="#c4d6cf"/><stop offset="1" stop-color="#a2bbb4"/></linearGradient>
+<linearGradient id="visor" x2=".3" y2="1"><stop stop-color="#3c5356"/><stop offset=".5" stop-color="#192f32"/><stop offset="1" stop-color="#0d2427"/></linearGradient>
+<linearGradient id="green" x2=".3" y2="1"><stop stop-color="#71eac0"/><stop offset="1" stop-color="#08745d"/></linearGradient>
+</defs>
+<g fill="url(#green)"><rect x="51" y="146" width="32" height="23" rx="10"/><rect x="97" y="146" width="32" height="23" rx="10"/></g>
+<g fill="url(#shell)"><rect x="51" y="92" width="78" height="66" rx="29"/><rect x="29" y="106" width="21" height="42" rx="11" transform="rotate(20 40 127)"/><rect x="130" y="106" width="21" height="42" rx="11" transform="rotate(-20 141 127)"/></g>
+<circle cx="90" cy="133" r="10" fill="#d0ded8"/><circle cx="90" cy="133" r="7" fill="url(#green)"/>
+<g class="head"><path d="M90 33V14" stroke="#478376" stroke-width="5"/><circle class="light" cx="90" cy="12" r="9" fill="url(#green)"/>
+<rect x="12" y="55" width="156" height="42" rx="18" fill="url(#green)"/>
+<rect x="23" y="27" width="134" height="89" rx="37" fill="url(#shell)"/>
+<rect x="34" y="40" width="112" height="64" rx="28" fill="#b9d2cb"/>
+<rect x="36" y="42" width="108" height="59" rx="26" fill="url(#visor)"/>
+<g class="eyes" fill="#72ffd2"><rect x="59" y="58" width="12" height="23" rx="6"/><rect x="109" y="58" width="12" height="23" rx="6"/></g>
+<path d="M84 81q6 6 12 0" fill="none" stroke="#81efce" stroke-width="3.5" stroke-linecap="round"/>
+</g></svg></div></div>
+<div id="speech"><b>Pip</b><span id="say" aria-live="polite"></span></div>
+</div>
+<div class="controls"><div class="tabs row" role="tablist" aria-label="Interact with Pip">
+<button role="tab" id="teach"><i data-i="pen"></i>Teach a phrase</button><button role="tab" id="command"><i data-i="chat"></i>Give a command</button><button role="tab" id="act"><i data-i="move"></i>Try an action</button>
+</div><p class="hint" id="hint"></p><form id="form" class="row"></form></div></section>
+<aside class="rail"><div class="panel pad"><div class="spread"><h2>Learning session</h2><span class="tag" id="state">Ready</span></div>
+<button id="progress" title="View lesson series"></button><div id="stats"></div>
+<div class="row"><button id="run" class="primary"></button><button id="step" title="Run one learning step"><i data-i="step"></i>Step</button></div>
+<div class="spread speed"><span class="row"><i data-i="speed"></i>Learning pace</span><select id="pace" aria-label="Learning pace"><option value="5000">Slow · 5s</option><option value="2400">Normal · 2.4s</option><option value="950">Fast · 1s</option></select></div></div>
+<div class="panel pad feed"><h2>What Pip noticed</h2><div id="insights"></div><div class="spread"><h2>Activity</h2><button id="history" class="bare">View log <i data-i="arrow"></i></button></div><div class="events" id="events"></div></div></aside>
+</div><div id="foot" class="spread"><span id="tutor"></span><button class="bare" id="info"><i data-i="help"></i>How it works</button></div>
+</main>
+<dialog id="dialog"><div class="spread"><h2 id="title"></h2><button aria-label="Close" class="bare" id="close"><i data-i="close"></i></button></div><div id="content"></div></dialog>
+<script type="text/plain" id="worker6">/*WORKER6*/</script>
+<script>
+/*BUNDLE*/
+</script></body></html>

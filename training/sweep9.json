@@ -1,0 +1,56 @@
+{
+  "one": {
+    "tasks": 80,
+    "test_items": 8960,
+    "bonus_new": 80,
+    "bonus_hits": 8960,
+    "plain_new": 59,
+    "plain_hits": 8547,
+    "bonus_won": 21,
+    "tied": 59
+  },
+  "and": {
+    "tasks": 80,
+    "test_items": 8960,
+    "bonus_new": 46,
+    "bonus_hits": 7962,
+    "plain_new": 29,
+    "plain_hits": 7688,
+    "tied": 63,
+    "bonus_won": 15,
+    "plain_won": 2
+  },
+  "xor": {
+    "tasks": 80,
+    "test_items": 8960,
+    "bonus_new": 53,
+    "bonus_hits": 5938,
+    "plain_new": 38,
+    "plain_hits": 5840,
+    "tied": 65,
+    "bonus_won": 11,
+    "plain_won": 4
+  },
+  "majority": {
+    "tasks": 80,
+    "test_items": 8960,
+    "bonus_new": 51,
+    "bonus_hits": 6321,
+    "plain_new": 28,
+    "plain_hits": 6381,
+    "tied": 59,
+    "bonus_won": 6,
+    "plain_won": 15
+  },
+  "noise": {
+    "tasks": 80,
+    "test_items": 8960,
+    "bonus_new": 36,
+    "bonus_hits": 4518,
+    "plain_new": 25,
+    "plain_hits": 4514,
+    "tied": 69,
+    "bonus_won": 8,
+    "plain_won": 3
+  }
+}
